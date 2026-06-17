@@ -1,0 +1,213 @@
+<html>
+<head>
+    <title>Jake Pandina</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <style>
+        h1 {
+            color: #00aaff; 
+            font-size: 50px; 
+            margin-bottom: 30px;
+            display: inline-block; /* Needs this so hover doesn't work for whole width*/
+        }
+        /* Making my name change color when hovered for fun!*/
+        h1:hover {
+            font-size: 53px;
+            color: #00ff
+        }
+        h2 {
+            color: #00aaff; 
+            font-size: 30px; 
+            margin-bottom: 30px
+        }
+
+        /* Change the font! */
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+
+        /* Add the border to the list, make it centered */
+        ul { 
+            border: 2px solid #333333; 
+            width: fit-content; 
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Clam chowder picture, making it a background image */
+        #food-picture {
+            display:inline-block;
+            vertical-align: top;
+            width: 300px;
+            height: 200px;
+            background-image: url('images/chowder.jpg');
+            background-size: contain;
+        }
+        #food-text {
+            display:inline-block;
+            margin-left: 20px;
+            vertical-align: top;
+            width: 400px;
+        }
+
+        /* Alternates color of table */
+        #book-table tr:nth-child(odd) {
+            background-color: #CFC9C4;
+        }
+
+        .title, .author, .summary {
+            text-align: center;
+        }
+        
+        /* Format the form as two columns */
+        #form-label {
+            display:inline-block;
+            text-align: right;
+            vertical-align: top;
+            margin-right: 10px;
+        }
+
+        #form-element {
+            display:inline-block;
+            vertical-align: top;
+        } 
+
+        /* Adjust vertical sizing */
+        #form-label label{
+            display:block;
+            margin-bottom: 5px; 
+        }
+        #form-element select, #form-element input {
+            display:block;
+            margin-bottom: 2.5px;
+        }
+
+        /* Facebook + X icons */
+        #icons {
+            position: fixed;
+            top: 100px;
+            right: 35px;
+        }
+        
+
+    </style>
+</head>
+
+<body>
+    <!-- My Name -->
+    <h1>Jake Pandina</h1>
+    <div id="icons">
+        <img src="images/facebook.svg"/>
+        <img src="images/twitter.svg"/>
+
+    </div>
+    <!-- Favorite Vacation -->
+    <h2>France</h2>
+    Last summer, I worked as a student assistant for the Tufts in Talloires 
+    program. Though it was not a vacation, it was 7 weeks in France, so I feel
+    like it counts. During that time, I fell in love with the outdoors; I hiked,
+    I swam, and I ran, and it was the motivating factor for my half marathon
+    in the fall. I learned a lot about French culture, and how good their 
+    chocolate is!
+
+    <!-- Pet Names -->
+    <h2>My Favorite Pet Names</h2>
+    <ul>
+        <li>A dog named Daisy</li>
+        <li>A fish named Goldie</li>
+        <li>A hamster named Cookie</li>
+    </ul>
+
+    <!-- Restaurant -->
+    <h2>My Favorite Restaurant</h2>
+    <a href="https://manoa.fish", target="_blank">Manoa Poke Shop</a><br/>
+
+    <!-- Food -->
+    <h2>My Favorite Food</h2>
+    <div id="food-picture"> </div>
+    <div id="food-text"> 
+        <p>   I love New England clam chowder! It's the best soup, and one of the 
+        best chowders I've had is at the Barking Crab in Boston. I like to 
+        throw in the oyster crackers at the beginning, letting them soften as 
+        I enjoy the rest of the bowl. Though I've never made clam chowder, I 
+        sure love to eat it!</p>
+    </div>
+
+    <!-- Favorite Book -->
+    <h2>My Favorite Books</h2>
+    <table id="book-table"; border="5" cell-spacing="0" cell-padding="2">
+        <tr>
+            <td class="title">The Way of Kings</td>
+            <td><img src="images/wayofkings.jpeg", style="height: 100px; vertical-align:middle"/></td>
+            <td class="author">Brandon Sanderson</td>
+            <td class="summary">In my opinion, Sanderson's best high fantasy novel. The story
+                follows a young slave named Kaladin discovering new powers and 
+                struggling with the reality of this fantasy world. </td>
+        </tr>
+        <tr>
+            <td class="title">Words of Radiance</td>
+            <td><img src="images/wordsofradiance.jpg", style="height: 100px; vertical-align: middle"/></td>
+            <td class="author">Brandon Sanderson</td>
+            <td class="summary">The sequel to the <i>Way of Kings</i>, <i>Words of Radiance</i> 
+            follows a newly powerful Kaladin fighting the Parshendi, a 
+            seemingly evil non-human race. It also follows a young girl named
+            Shallan who is attempting to reconcile with her past.</td>
+
+        </tr>
+        <tr>
+            <td class="title">Eragon</td>
+            <td><img src="images/eragon.jpg", style="height: 100px; vertical-align: middle"/></td>
+            <td class="author">Christopher Paolini</td>
+            <td class="summary">Another fantasy story, <i>Eragon</i> follows the story of a 
+                young farmboy who has just discovered a dragon egg, and with it
+                an entirely new world."</td>
+
+        </tr>
+        <tr>
+            <td class="title">I Am Number Four</td>
+            <td><img src="images/iamnumberfour.jpg", style="height: 100px; vertical-align: middle"/></td>
+            <td class="author">Pittacus Lore</td>
+            <td class="summary"><i>I Am Number Four</i> follows a teenager from the planet 
+            Lorien coming into his powers while running from the evil race 
+            from another planet.</td>
+
+        </tr>
+    </table>
+
+    <!-- About You! -->
+    <h2>Tell Me About You!</h2>
+    <form method="get" action="#">
+        <div id="form-label">
+            <label>Name: </label>
+            <label>Email: </label>
+            <label>City:</label>
+            <label>State:</label>
+        </div>
+        <div id="form-element">
+            <input type="text" name="name" id="the_name"/> 
+            <input type="text" name="email" id="the_email"/> 
+            <input type="text" name="city" id="the_city"/>
+            <select name="states" id="states">
+                <option value="none">none</option>
+                <option value="New Jersey">New Jersey</option>
+                <option value="New York">New York</option>
+                <option value="Massachusetts">Massachusetts</option>
+                <option value="Connecticut">Connecticut</option>
+                <option value="Pennsylvania">Pennsylvania</option>
+                <option value="New Hampshire">New Hampshire</option>
+                <option value="Vermont">Vermont</option>
+            </select>
+            <input type="submit"/>
+        </div>
+        
+    
+
+    </form>
+
+
+</body>
+
+</html>
